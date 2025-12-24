@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="datafilter:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/datafilter_jar</output-path>
+    <root id="archive" name="datafilter.jar">
+      <element id="module-output" name="datafilter" />
+    </root>
+  </artifact>
+</component>
